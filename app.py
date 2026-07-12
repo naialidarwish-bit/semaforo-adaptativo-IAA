@@ -412,22 +412,6 @@ elif tipo == "Video" and archivo is not None:
 
 st.divider()
 
-st.subheader("📋 Funcionamiento del algoritmo")
-
-st.markdown("""
-1. Se captura una imagen o video desde una cámara.
-2. YOLOv8 detecta automáticamente los vehículos.
-3. Se cuentan autos, motos, buses y camiones.
-4. Se calcula la carga vehicular asignando mayor peso a buses y camiones.
-5. El algoritmo determina el tiempo óptimo de luz verde mediante:
-
-  ⏰ Tiempo Verde = 20 + (0.8 × Carga Vehicular) ⏰
-
-6. El semáforo adapta automáticamente su duración para optimizar el flujo del tránsito.
-""")
-
-st.divider()
-
 st.caption(
     "Proyecto desarrollado para la aplicación de Inteligencia Artificial "
     "en la gestión inteligente del tráfico vehicular. "
